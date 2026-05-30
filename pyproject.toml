@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "autopage"
+version = "0.1.0"
+requires-python = ">=3.14,<4"
+dependencies = []
+
+[project.scripts]
+autopage = "autopage.server:main"
+
+[dependency-groups]
+dev = [
+    "pyrefly>=1.0.0",
+    "pytest>=9.0.3",
+    "ruff>=0.15.14",
+]
+
+[tool.ruff]
+line-length = 120

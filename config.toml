@@ -1,0 +1,18 @@
+[server]
+port = 8742
+rate_window = 60   # seconds
+rate_max = 5       # max requests per rate_window per IP
+
+[schedule]
+window = "Fri 19:00-21:00"  # day HH:MM-HH:MM, 24h, Central time
+timezone = "America/Chicago"
+
+[pager]
+message = "OFFICE HOURS ON CALL"
+
+[logging]
+file = "autopage.log"
+
+[mock]
+# Pretend it's this day/time for schedule checks. Comment out to use real clock.
+# time = "Mon 19:30"
